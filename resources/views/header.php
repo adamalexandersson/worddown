@@ -15,7 +15,7 @@ if (!defined('ABSPATH')) {
     <div class="worddown-header-bar">
         <div class="worddown-header-logo-bar">
             <div class="worddown-header-logo">
-                <?php echo wp_kses(icon('worddown-alt'), allowed_svg_tags()); ?>
+                <?php echo wp_kses(icon('worddown'), allowed_svg_tags()); ?>
             </div>
 
             <h4 class="worddown-header-title"><?php echo esc_attr(config('app.name')) ?></h4>

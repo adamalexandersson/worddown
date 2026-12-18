@@ -240,6 +240,15 @@ This plugin is licensed under the GPL v2 or later.
 
 ## Changelog
 
+### 1.2.6
+- Declare WordPress 7.2 support
+- Update npm and Composer dependencies
+- Use the Worddown icon in the admin header and menu
+
+### 1.2.5
+- Keep admin styles working when another stylesheet declares CSS cascade layers first
+- Update npm and Composer dependencies
+
 ### 1.2.4
 - Declaring support for upcoming Wordpress 7.1
 

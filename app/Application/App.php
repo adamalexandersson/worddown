@@ -78,7 +78,7 @@ class App
             'manage_options',
             'worddown',
             false,
-            menu_icon_url('worddown-alt'),
+            menu_icon_url('worddown'),
             30
         );
     }

@@ -57,7 +57,7 @@ if (!function_exists('prepare_menu_icon_svg')) {
         $svg = preg_replace('/<svg\b/i', '<svg width="20" height="20"', $svg, 1);
         $svg = preg_replace('/\sfill="currentColor"/i', '', $svg);
 
-        return preg_replace('/<path\b/i', '<path fill="#ffffff"', $svg, 1);
+        return preg_replace('/<path\b/i', '<path fill="#ffffff"', $svg);
     }
 }
 
