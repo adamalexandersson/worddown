@@ -123,7 +123,7 @@ If you use **Loco Translate** or placed a **custom** `worddown-*.mo` in `wp-cont
 = 1.2.6 =
 * Declare WordPress 7.2 support
 * Update npm and Composer dependencies
-* Use the Worddown icon in the admin header and menu
+* Use the Worddown icon in the admin menu
 
 = 1.2.5 =
 * Keep admin styles working when another stylesheet declares CSS cascade layers first
